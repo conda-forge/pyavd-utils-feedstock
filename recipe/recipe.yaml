@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.14"
+  version: "0.0.15"
 
 package:
   name: pyavd-utils
@@ -11,7 +11,7 @@ source:
   # No sdist is published to PyPI (only wheels), so we build from the tagged
   # GitHub release of the actual source repository instead.
   url: https://github.com/aristanetworks/pyavd-utils/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 817a6f8c998ab31157be8fe20ce7c566372a50343904cbef64e779a054b51d50
+  sha256: 664f0cd89517d140aab650b4fb0b370f7338369d3111c1d9f0472dbf6cf1fd81
 
 build:
   number: 0
